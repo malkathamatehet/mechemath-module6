@@ -68,12 +68,12 @@ function modal_string()
     Ur_mat_mode = [Ur_mat_mode, 0];
 
     
-    path = 'C:\Users\mgazit\OneDrive - Olin College of Engineering\MechE Math\mechemath-module6\plots\';
-    fname = 'vibrating_string__mode3_ani.avi';
-    input = [path, fname];
-    
-    writerObj = VideoWriter(input);
-    open(writerObj);
+    % path = 'C:\Users\mgazit\OneDrive - Olin College of Engineering\MechE Math\mechemath-module6\plots\';
+    % fname = 'vibrating_string__mode3_ani.avi';
+    % input = [path, fname];
+    % 
+    % writerObj = VideoWriter(input);
+    % open(writerObj);
 
     fig1=figure(1);
     tcl = tiledlayout(2, 1);
@@ -134,9 +134,9 @@ function modal_string()
         set(mode_plot_mass, 'xdata', x_pos(i,2:(num_masses+1)), 'ydata', Ur_mat_mode(2:(num_masses+1)));
         drawnow
         current_frame = getframe(fig1);
-        writeVideo(writerObj, current_frame);
+        % writeVideo(writerObj, current_frame);
     end
-    close(writerObj);
+    % close(writerObj);
     
 
 

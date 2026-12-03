@@ -1,0 +1,29 @@
+function wave_modal(string_params, mode_num)
+
+    num_masses = 500;
+    total_mass = 1;
+    tension_force = 1;
+    string_length = 10;
+    damping_coeff = 0;
+    dx = string_length/(num_masses+1);
+    
+
+    %generate the struct
+    string_params = struct();
+    string_params.n = num_masses;
+    string_params.M = total_mass;
+    
+    string_params.Tf = tension_force;
+    string_params.L = string_length;
+    string_params.c = damping_coeff;
+    string_params.dx = dx;
+
+    rho = string_params.M / string_params.L;
+    c = sqrt(string_params.Tf / rho);
+    freq = c*(pi*mode_num)/string_params.L;
+
+    x_list = linspace(0,string_params.L,1000);
+    mode_shape = sin((pi*mode_num)/string_params.L * x_list);
+
+    plot(x_list, mode_shape)
+end
