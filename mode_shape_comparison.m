@@ -72,7 +72,7 @@ end
     title("Continuous Mode Shape: Mode 7", Interpreter="latex", FontSize=18)
     hold off;
 
-    sgtitle("Comparison of Continuous and Discrete Mode Shapes", "interpreter", "latex", FontSize=20)
+    sgtitle("Comparison of Continuous and Discrete Mode Shapes: 8 Masses", "interpreter", "latex", FontSize=20)
 
     exportgraphics(fig1, 'plots/disc_cont_comparison_low_mass.png', 'Resolution',300)
 
