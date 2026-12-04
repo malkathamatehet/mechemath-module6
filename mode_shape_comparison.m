@@ -74,6 +74,6 @@ end
 
     sgtitle("Comparison of Continuous and Discrete Mode Shapes: 8 Masses", "interpreter", "latex", FontSize=20)
 
-    exportgraphics(fig1, 'plots/disc_cont_comparison_low_mass.png', 'Resolution',300)
+    exportgraphics(fig1, 'plots/disc_cont_comparison_low_mass.png', 'Resolution',300) 
 
 
